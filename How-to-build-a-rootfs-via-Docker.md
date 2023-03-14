@@ -5,7 +5,7 @@
 > ./build_via_docker
 
 # How to extract rootfs into a tarball
-If you want to extract the rootfs (into tarball) run 
+If you want to extract the rootfs into a tarball, simply run 
 > ./build_via_docker xfs
 
 Then you should see a filesystem.tar in the 'build' directory
