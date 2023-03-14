@@ -5,7 +5,8 @@
 
 2. Follow the instructions in 手册/编译手册.pdf. You should at least be able to run
    > ./build.sh full
-   as indicated in section 4.3,
+   
+   as is instructed in section 4.3,
 
 3. git clone this repository. You should find a tools/make_emmc directory in it.
 
