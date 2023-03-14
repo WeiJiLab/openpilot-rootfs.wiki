@@ -12,5 +12,5 @@
 
 4. Follow the instructions in README.md
 
-# How to download into the OK8MP-C board
+# How to download emmc image into the OK8MP-C board
 Follow the instructions in section 5.1 of 手册/编译手册.pdf
