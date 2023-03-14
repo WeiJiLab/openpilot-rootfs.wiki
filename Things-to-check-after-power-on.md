@@ -18,7 +18,7 @@
 
   （注：在docker build中做这一步无效）
 
-3. （可删除：scons 编译的缓存文件其实不需要了）
+3. （这一步不必做，因为 scons 编译的缓存文件已经不需要了）
    > sudo mv /data/scons_cache /tmp
 
 4. 创建 .comma 目录
