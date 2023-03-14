@@ -1,4 +1,4 @@
-Welcome to the openpilot-rootfs wiki!
+Welcome to the openpilot-rootfs wiki! The purpose of this project is to build a rootfs for the OK8MP-C board to run openpilot on it.
 
 # FAQ
 
