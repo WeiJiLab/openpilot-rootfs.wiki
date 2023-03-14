@@ -15,5 +15,5 @@
 6. 将 launch_chffrplus.sh 中 agnos_init 注掉
 
 # 启动 Openpilot 应用程序
-cd /data/openpilot
+> cd /data/openpilot
 ./launch_openpilot.sh
