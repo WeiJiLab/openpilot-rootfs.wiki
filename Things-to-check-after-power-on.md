@@ -1,13 +1,14 @@
 注：我们的项目仍然非常不完善。以下步骤中有一些完全可以做进 Docker image 中，不需要手动检查。
 
-# root登录
+# 以root的身份登录（密码：lito）
 1. chmod 4755 /usr/bin/sudo
 2. echo “127.0.0.1  localhost” > /etc/hosts
 
-# lito登录
+# 以用户lito的身份登录（密码：lito）
 1. 下列写入.bashrc：
-	source /etc/profile
-	export LD_LIBRARY_PATH=/data/openpilot/third_party/acados/larch64/lib
+   > source /etc/profile
+
+   > export LD_LIBRARY_PATH=/data/openpilot/third_party/acados/larch64/lib
 2. sudo chown -R lito:lito /data（在docker build中做这一步无效）
 3. sudo mv scons_cache /tmp
 4. cd <lito’s home>，mkdir .comma，chmod a+rw .comma
