@@ -1,5 +1,12 @@
 # How to create emmc image
 
+1. Make sure you have downloaded OK8MP-linux-Qt SDK from https://pan.baidu.com/e/verify?surl=TY4R5BrAnjAuTTJj9fNGWw
+   The pass code is 7qc8
 
+2. follow the instructions in 手册/编译手册.pdf to build 
+
+3. git clone this repository. You should find a tools/make_emmc directory in it.
+
+4. Follow the instructions in README.md
 
 # How to download into the OK8MP-C board
