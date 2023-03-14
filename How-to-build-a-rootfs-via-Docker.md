@@ -4,7 +4,7 @@
 2. Open a terminal and run 
 > ./build_via_docker
 
-After 10~20 minutes, run
+The build may take 10~20 minutes, depending on your network condition and machine capabilities. After the build is finished, run
 > docker images
 
 and you should see an image called ok8mp-ubuntu-builder
