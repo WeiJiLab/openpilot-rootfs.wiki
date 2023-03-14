@@ -5,7 +5,7 @@
 2. echo “127.0.0.1  localhost” > /etc/hosts
 
 # 以用户lito的身份登录（密码：lito）
-1. 下列写入.bashrc：
+1. 以下内容写入/home/lito/.bashrc：
    > source /etc/profile
 
    > export LD_LIBRARY_PATH=/data/openpilot/third_party/acados/larch64/lib
