@@ -16,4 +16,4 @@
 
 # 启动 Openpilot 应用程序
 > cd /data/openpilot
-./launch_openpilot.sh
+> ./launch_openpilot.sh
