@@ -1,5 +1,9 @@
 Welcome to the openpilot-rootfs wiki!
 
-> How to build a rootfs via Docker
+# FAQ
 
-> How to make emmc image and burn into ok8mp board?
+- How to build a rootfs via Docker
+
+- How to make emmc image and burn into ok8mp board?
+
+- Things to check after power on
