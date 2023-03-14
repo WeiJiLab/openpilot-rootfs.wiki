@@ -4,6 +4,18 @@
 2. Open a terminal and run 
 > ./build_via_docker
 
+After 10~20 minutes, run
+> docker images
+
+and you should see an image called ok8mp-ubuntu-builder
+
+## Notes
+1. Building the docker image may take a long time.
+2. After cloning the openpilot project, a couple of submodules will be automatically downloaded by
+> git submodule --init
+
+If you are in mainland China, make sure you have a VPN, otherwise the download process may not be stable.
+
 # How to extract rootfs into a tarball
 If you want to extract the rootfs into a tarball, simply run 
 > ./build_via_docker xfs
