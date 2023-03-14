@@ -6,4 +6,5 @@
 Bonus:
 If you want to extract the rootfs (into tarball) run 
 > ./build_via_docker xfs
+
 Then you should see a filesystem.tar in the 'build' directory
