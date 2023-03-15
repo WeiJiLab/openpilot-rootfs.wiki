@@ -9,7 +9,7 @@ Welcome to the openpilot-rootfs wiki! The purpose of this project is to build a 
 # Current Status of the Project
 ## Live Update as of March 15th, 2023
 This is a picture displaying the print-outs after launching openpilot on the OK8MP-C dev board.
-After startup and initialization, openpilot prints out its running components on a regular basis, typically twice a second. You can see that the some of its components have been started up, including logmessaged, ui, soundd, etc. where the 'd' means daemon. To double check, you can also connect to OK8MP-C board via Ethernet and ssh, and type
+After startup and initialization, openpilot prints out its running components on a regular basis, typically twice a second. You can see that the some of its components have been started up, including logmessaged, ui, soundd, etc. where the 'd' means daemon. To double check, you can also [connect to OK8MP-C board via SSH](https://github.com/WeiJiLab/openpilot-rootfs/wiki/Connect-to-OK8MP-dev-board-via-SSH), and type
 > ps -ef
 
 to make sure that these daemons are really running. 
