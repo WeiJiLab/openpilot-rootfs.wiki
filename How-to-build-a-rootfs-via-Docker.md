@@ -13,7 +13,7 @@
 ## Notes
 1. Building the docker image may take as long as 10~20 minutes, depending on your network condition and machine capabilities.
 2. After cloning the openpilot project, a couple of submodules will be automatically downloaded by
-> git submodule update --init
+   > git submodule update --init
 
    If you are in mainland China, it is advised that you use a VPN to connect to the internet, otherwise the submodule update process may not be stable.
 
