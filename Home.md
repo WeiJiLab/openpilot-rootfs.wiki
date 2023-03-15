@@ -29,4 +29,4 @@ However, openpilot comes with a GUI, which has not been started up, as you can s
 
 - [Things to check after power on](https://github.com/WeiJiLab/openpilot-rootfs/wiki/Things-to-check-after-power-on)
 
-- [How to connect to OK8MP-C via ssh]()
+- [How to connect to OK8MP-C via SSH](https://github.com/WeiJiLab/openpilot-rootfs/wiki/Connect-to-OK8MP-C-via-SSH)
