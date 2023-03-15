@@ -14,7 +14,7 @@ and you should see an image called **ok8mp-ubuntu-builder**
 2. After cloning the openpilot project, a couple of submodules will be automatically downloaded by
 > git submodule update --init
 
-If you are in mainland China, make sure you have a VPN, otherwise the download process may not be stable.
+   If you are in mainland China, it is advised that you use a VPN to connect to the internet, otherwise the submodule update process may not be stable.
 
 # How to extract rootfs into a tarball
 To extract the rootfs into a tarball, simply run 
