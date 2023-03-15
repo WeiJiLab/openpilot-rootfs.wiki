@@ -2,12 +2,12 @@
 0. Make sure you have git and docker installed on your PC
 1. git clone this repository, and cd into it
 2. Open a terminal and run 
-> ./build_via_docker
+   > ./build_via_docker
 
-After the build is finished, run
-> docker images
+   After the build is finished, run
+   > docker images
 
-and you should see an image called **ok8mp-ubuntu-builder**
+   and you should see an image called **ok8mp-ubuntu-builder**
 
 ## Notes
 1. Building the docker image may take as long as 10~20 minutes, depending on your network condition and machine capabilities.
