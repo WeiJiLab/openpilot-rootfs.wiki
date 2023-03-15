@@ -1,5 +1,16 @@
 Welcome to the openpilot-rootfs wiki! The purpose of this project is to build a rootfs for the OK8MP-C board to run openpilot on it.
 
+# Roadmap
+1. Build a rootfs with openpilot pre-installed
+2. Create and download the image to OK8MP-C dev board
+3. Test openpilot (on OK8MP-C) with a Carla simulator (on PC)
+4. Test openpilot (On OK8MP-C) on real cars
+
+# Current Status of the Project (Live Update as of March 15th, 2023)
+This is a picture displaying the print-outs after launching openpilot on the OK8MP-C dev board.
+After startup and initialization, openpilot prints out its running components on a regular basis, typically twice a second. You can see that the some of its components have been started up, including logmessaged, ui, soundd, etc. where the 'd' means daemon.
+<img width="1263" alt="Screen Shot 2023-03-15 at 13 36 16" src="https://user-images.githubusercontent.com/11036129/225216908-de87108e-a86b-4cd1-95f3-c6fa2deca078.png">
+
 # FAQ
 
 - [How to build a rootfs via Docker](https://github.com/WeiJiLab/openpilot-rootfs/wiki/How-to-build-a-rootfs-via-Docker)
