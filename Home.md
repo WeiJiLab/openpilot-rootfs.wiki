@@ -3,8 +3,9 @@ Welcome to the openpilot-rootfs wiki! The purpose of this project is to build a 
 # Roadmap
 1. Build a rootfs with openpilot pre-installed
 2. Create and download the image to OK8MP-C dev board
-3. Test openpilot (on OK8MP-C) with a Carla simulator (on PC)
-4. Test openpilot (On OK8MP-C) on real cars
+3. Adapt device drivers to the OK8MP-C board
+4. Test openpilot (on OK8MP-C) with a Carla simulator (on PC)
+5. Test openpilot (On OK8MP-C) on real cars
 
 # Current Status of the Project
 ## Live Update as of March 15th, 2023
@@ -15,7 +16,7 @@ After startup and initialization, openpilot prints out its running components on
 to make sure that these components are indeed running. 
 
 ## Known problems as of March 15, 2023
-However, **some core components of openpilot, including controller (controlsd), planner (plansd) have not yet shown up**. This needs to be fixed. Apart from that, **openpilot comes with a GUI, which has not been started up**, as indicated by the 7th line:
+However, **some core components of openpilot, including model (modeld) controller (controlsd), camera (camerad), etc. have not yet shown up**. This needs to be fixed. Apart from that, **openpilot comes with a GUI, which has not been started up**, as indicated by the 7th line:
 
 > : could not connect to display  
   : This application failed to start because no Qt platform plugin could be initialized ...
