@@ -6,7 +6,8 @@ Welcome to the openpilot-rootfs wiki! The purpose of this project is to build a 
 3. Test openpilot (on OK8MP-C) with a Carla simulator (on PC)
 4. Test openpilot (On OK8MP-C) on real cars
 
-# Current Status of the Project (Live Update as of March 15th, 2023)
+# Current Status of the Project
+## Live Update as of March 15th, 2023
 This is a picture displaying the print-outs after launching openpilot on the OK8MP-C dev board.
 After startup and initialization, openpilot prints out its running components on a regular basis, typically twice a second. You can see that the some of its components have been started up, including logmessaged, ui, soundd, etc. where the 'd' means daemon. To double check, you can also connect to OK8MP-C board via Ethernet and ssh, and type
 > ps -ef
@@ -15,9 +16,8 @@ to make sure that these daemons are really running.
 
 However, openpilot comes with a GUI, which has not been started up, as you can see on the 7th line:
 
-> : could not connect to display
-
-> : This application failed to start because no Qt platform plugin could be initialized ...
+> : could not connect to display  
+  : This application failed to start because no Qt platform plugin could be initialized ...
 
 <img width="1263" alt="Screen Shot 2023-03-15 at 13 36 16" src="https://user-images.githubusercontent.com/11036129/225216908-de87108e-a86b-4cd1-95f3-c6fa2deca078.png">
 
