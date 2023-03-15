@@ -28,7 +28,7 @@
    > cd /data/openpilot  
      mkdir prebuilt
    
-6. 将 launch_chffrplus.sh 调用 agnos_init 的地方注掉
+6. 将 launch_chffrplus.sh 调用 agnos_init 的地方注掉，原因在于 AGNOS 是 commaai 为 comma3 硬件运行 openpilot 定制的操作系统，不适用于 OK8MP-C
 
 # 启动 Openpilot 应用程序
 > cd /data/openpilot  
