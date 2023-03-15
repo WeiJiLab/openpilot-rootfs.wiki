@@ -12,7 +12,7 @@ and you should see an image called ok8mp-ubuntu-builder
 ## Notes
 1. Building the docker image may take a long time.
 2. After cloning the openpilot project, a couple of submodules will be automatically downloaded by
-> git submodule --init
+> git submodule update --init
 
 If you are in mainland China, make sure you have a VPN, otherwise the download process may not be stable.
 
