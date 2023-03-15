@@ -1,4 +1,5 @@
 # How to build a rootfs via Docker
+## Warning: it is best advised that the build process run on an aarch64 machine (e.g. Apple M1). If you build this Docker image on a x86_64 machine, the image may not suit well to OK8MP-C dev board.
 0. Make sure you have git and docker installed on your PC
 1. git clone this repository, and cd into it
 2. Open a terminal and run 
