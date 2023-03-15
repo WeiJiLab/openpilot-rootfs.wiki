@@ -9,9 +9,8 @@
 
 # 以用户lito的身份登录（密码：lito）
 1. 以下内容写入/home/lito/.bashrc：
-   > source /etc/profile
-
-   > export LD_LIBRARY_PATH=/data/openpilot/third_party/acados/larch64/lib
+   > source /etc/profile  
+     export LD_LIBRARY_PATH=/data/openpilot/third_party/acados/larch64/lib
 
 2. 让 lito 用户作为 /data 目录的拥有者
    > sudo chown -R lito:lito /data
@@ -22,18 +21,15 @@
    > sudo mv /data/scons_cache /tmp
 
 4. 创建 .comma 目录
-   > cd /home/lito
-
-   > mkdir .comma，chmod a+rw .comma
+   > cd /home/lito  
+     mkdir .comma，chmod a+rw .comma
 
 5. 在 openpilot 下创建 prebuilt 目录，不然会启动 scons 构建
-   > cd /data/openpilot
-  
-   > mkdir prebuilt
+   > cd /data/openpilot  
+     mkdir prebuilt
    
 6. 将 launch_chffrplus.sh 调用 agnos_init 的地方注掉
 
 # 启动 Openpilot 应用程序
-> cd /data/openpilot
-
-> ./launch_openpilot.sh
+> cd /data/openpilot  
+  ./launch_openpilot.sh
