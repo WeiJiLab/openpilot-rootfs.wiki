@@ -2,7 +2,7 @@
 0. Make sure you have git and docker installed on your PC
 1. git clone this repository, and cd into it
 2. Open a terminal and run 
-   > cd <your local repository of openpilot-rootfs project>  
+   > cd \<your local repository of openpilot-rootfs project\>  
      ./build_via_docker
 
    After the build is finished, run
