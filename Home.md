@@ -12,9 +12,9 @@ This is a picture displaying the print-outs after launching openpilot on the OK8
 After startup and initialization, openpilot prints out its running components on a regular basis, typically twice a second. You can see that the some of its components have been started up, including logmessaged, ui, soundd, etc. where the 'd' means daemon. To double check, you can also [connect to OK8MP-C board via SSH](https://github.com/WeiJiLab/openpilot-rootfs/wiki/Connect-to-OK8MP-dev-board-via-SSH), and type
 > ps -ef
 
-to make sure that these daemons are really running. 
+to make sure that these components are indeed running. 
 
-However, openpilot comes with a GUI, which has not been started up, as you can see on the 7th line:
+However, **some core components of openpilot, including controller (controlsd), planner (plansd) have not yet shown up**. This needs to be fixed. Apart from that, **openpilot comes with a GUI, which has not been started up**, as indicated by the 7th line:
 
 > : could not connect to display  
   : This application failed to start because no Qt platform plugin could be initialized ...
