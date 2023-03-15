@@ -14,7 +14,7 @@ After startup and initialization, openpilot prints out its running components on
 
 to make sure that these components are indeed running. 
 
-## Problems known as of March 15, 2023
+## Known problems as of March 15, 2023
 However, **some core components of openpilot, including controller (controlsd), planner (plansd) have not yet shown up**. This needs to be fixed. Apart from that, **openpilot comes with a GUI, which has not been started up**, as indicated by the 7th line:
 
 > : could not connect to display  
