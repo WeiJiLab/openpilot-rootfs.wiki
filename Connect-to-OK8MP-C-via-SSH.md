@@ -10,9 +10,11 @@
 OK8MP-C 有两个以太网口，上方的为 eth1，下方的为 eth0。用
 > ifconfig
 
-命令确认其中一个网口已配置并启动。如果没有，按如下方法设置：
-> sudo ifconfig eth0 <ip> netmask <mask>  
+命令确认其中一个网口已配置并启动。如果没有，按如下方法为 OK8MP-C 设置 IP 地址：
+> sudo ifconfig eth0 \<ip\> netmask \<mask\>  
   sudo ifconfig eth0 up
 
-最后，将 PC 和 OK8MP-C 用以太网口连接起来，在 PC 端
-> ssh lito@<ip>
+将 PC 和 OK8MP-C 用以太网口连接起来，在 PC 端配置有线网络，使其和 OK8MP-C 处于同一网段内，最后
+> ssh lito@\<ip\>
+
+其中 \<ip\> 是 OK8MP-C 配置的 IP 地址
